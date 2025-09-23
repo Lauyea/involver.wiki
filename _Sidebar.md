@@ -1,5 +1,6 @@
 ![Project Logo](https://involver.tw/favicon.ico)
 # Menu
+* [Initialize](https://github.com/Lauyea/involver/wiki/Initialize)
 * [Home](Home)
 * 常用指令
   * [dotnet format](https://github.com/Lauyea/involver/wiki/dotnet-format)
